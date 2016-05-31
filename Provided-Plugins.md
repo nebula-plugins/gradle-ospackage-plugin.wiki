@@ -163,3 +163,16 @@ Once configured with a system packaging task, the project will produce a DEB or 
 
 Combine the above two plugins to create a self-running daemon out of a [Application plugin](http://www.gradle.org/docs/current/userguide/application_plugin.html)
 project.
+
+## Usage
+
+Since this plugin is making the daemon for you, it could be difficult to access the standard daemon configuration. To
+alleviate this, there's a extension provided for configuring the application daemon, called _applicationdaemon_:
+
+    applicationdaemon {
+        user = "nobody"
+    }
+
+Once configured, the project will produce a DEB and a RPM with the context of the application and the relevant daemon scripts:
+
+    gradlew buildDeb buildRpm
