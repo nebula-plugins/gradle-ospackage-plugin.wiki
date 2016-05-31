@@ -1,16 +1,3 @@
-## Usage
-
-Since this plugin is making the daemon for you, it could be difficult to access the standard daemon configuration. To
-alleviate this, there's a extension provided for configuring the application daemon, called _applicationdaemon_:
-
-    applicationdaemon {
-        user = "nobody"
-    }
-
-Once configured, the project will produce a DEB and a RPM with the context of the application and the relevant daemon scripts:
-
-    gradlew buildDeb buildRpm
-
 # Full Usage Example
 ```
     buildscript {
