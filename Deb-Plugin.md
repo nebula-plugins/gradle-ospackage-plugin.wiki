@@ -91,7 +91,7 @@ or
 requires(String packageName, String version, int flag) 
 ```
 
-For information about possible flags, see [Dependency.groovy](https://github.com/nebula-plugins/gradle-ospackage-plugin/blob/master/src/main/groovy/com/netflix/gradle/plugins/packaging/Dependency.groovy#L37).
+For information about possible flags, see [Dependency.groovy](https://github.com/nebula-plugins/gradle-ospackage-plugin/blob/master/src/main/groovy/com/netflix/gradle/plugins/packaging/Dependency.groovy#L43).
 
 # Other Relationships
 
