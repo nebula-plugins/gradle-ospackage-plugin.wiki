@@ -31,10 +31,10 @@ be set, which are specific to DEBs. Quite of them have defaults which fall back 
 
 | Value | Description |
 | --- | --- |
-| `packageName` | Default to project.name |
+| `packageName` | Default to `project.name` |
 | `release` | DEB Release |
-| `version` | Version field, defaults to project.version |
-| `epoch` | Epoch, defaults to 0 |
+| `version` | Version field, defaults to `project.version` |
+| `epoch` | Epoch, defaults to `0` |
 | `user` | Default user to permission files to |
 | `permissionGroup` | Default group to permission files to, "group" is used by Gradle for the display of tasks |
 | `packageGroup` | |
