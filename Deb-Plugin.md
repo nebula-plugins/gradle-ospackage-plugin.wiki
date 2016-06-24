@@ -29,41 +29,43 @@ specifying "from" and "into" calls, read more in the [Copying files](http://www.
 section of the Gradle documentation.  On top of the standard available methods, there are some additional values that
 be set, which are specific to DEBs. Quite of them have defaults which fall back to fields on the project.
 
-* _packageName_ - Default to project.name
-* _release_ - DEB Release
-* _version_ - Version field, defaults to project.version
-* _epoch_ - Epoch, defaults to 0
-* _user_ - Default user to permission files to
-* _permissionGroup_ - Default group to permission files to, "group" is used by Gradle for the display of tasks
-* _packageGroup_
-* _buildHost_
-* _summary_
-* _packageDescription_
-* _license_
-* _packager_
-* _distribution_
-* _vendor_
-* _url_
-* _signingKeyId_
-* _signingKeyPassphrase_
-* _signingKeyRingFile_
-* _sourcePackage_
-* _provides_
-* _createDirectoryEntry [Boolean]_
-* uid - Default uid of files
-* gid - Default gid of files
-* _arch_ - Architecture, defaults ot "all". E.g. "amd64", "all"
-* _maintainers_ - Defaults to packager
-* _uploaders_ _ Defaults to packager
-* _priority_
-* _multiArch_ - Configure multi-arch behavior: NONE (default), SAME, FOREIGN, ALLOWED (see: https://wiki.ubuntu.com/MultiarchSpec )
-* _conflicts_
-* _recommends_
-* _suggests_
-* _enhances_
-* _preDepends_
-* _breaks_
-* _replaces_
+| Value | Description |
+| --- | --- |
+| `packageName` | Default to project.name |
+| `release` | DEB Release |
+| `version` | Version field, defaults to project.version |
+| `epoch` | Epoch, defaults to 0 |
+| `user` | Default user to permission files to |
+| `permissionGroup` | Default group to permission files to, "group" is used by Gradle for the display of tasks |
+| `packageGroup` | |
+| `buildHost` | |
+| `summary` | |
+| `packageDescription` | Defaults to `project.description` |
+| `license` | |
+| `packager` | |
+| `distribution` | |
+| `vendor` | |
+| `url` | |
+| `signingKeyId` | |
+| `signingKeyPassphrase` | |
+| `signingKeyRingFile` | |
+| `sourcePackage` | |
+| `provides` | |
+| `createDirectoryEntry [Boolean]` | |
+| uid | Default uid of files |
+| gid | Default gid of files |
+| `arch` | Architecture, defaults ot "all". E.g. "amd64", "all" |
+| `maintainers` | Defaults to packager |
+| `uploaders` | Defaults to packager |
+| `priority` | |
+| `multiArch` | Configure multi-arch behavior: NONE (default), SAME, FOREIGN, ALLOWED (see: https://wiki.ubuntu.com/MultiarchSpec ) |
+| `conflicts` | |
+| `recommends` | |
+| `suggests` | |
+| `enhances` | |
+| `preDepends` | |
+| `breaks` | |
+| `replaces` | |
 
 # Symbolic Links
 
