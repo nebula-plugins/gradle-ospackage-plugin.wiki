@@ -3,23 +3,22 @@ derived from Debian, e.g. Ubuntu.  It leverages [JDeb](https://github.com/tcurdt
 
 # Basic Usage
 
-```
-    buildscript {
-        repositories {
-            jcenter()
-        }
-
-        dependencies {
-            classpath 'com.netflix.nebula:gradle-ospackage-plugin:1.12.2'
-        }
+```gradle
+buildscript {
+    repositories {
+        jcenter()
     }
 
-    apply plugin: 'nebula.deb'
-
-    task fooDeb(type: Deb) {
-        release '1'
+    dependencies {
+        classpath 'com.netflix.nebula:gradle-ospackage-plugin:1.12.2'
     }
+}
 
+apply plugin: 'nebula.deb'
+
+task fooDeb(type: Deb) {
+    release '1'
+}
 ```
 
 # Task Usage
