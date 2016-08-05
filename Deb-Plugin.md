@@ -120,6 +120,14 @@ corresponding methods can be called multiple times, and the contents will be app
 * _installUtils_ - Scripts which are prefixed to all the other scripts.
 * _configurationFiles_ - Files to be labeled as configuration files
 
+Complete maintainer scripts can also be provided as files:
+* _preInstallFile_ file('./scripts/my-preinstall-file.sh')
+* _postInstallFile_
+* _preUninstallFile_
+* _postUninstallFile_
+
+Calling a complete file directive and the contents directives above will throw an exception. For example, a build script cannot have both _preInstallFile_ and _preInstall_.
+
 # User-Defined Control Headers
 
 Per the [Debian Policy Manual](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s5.7), user-defined headers
