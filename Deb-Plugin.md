@@ -54,7 +54,7 @@ be set, which are specific to DEBs. Quite of them have defaults which fall back 
 | uid | Default uid of files |
 | gid | Default gid of files |
 | `arch` | Architecture, defaults ot "all". E.g. "amd64", "all" |
-| `maintainers` | Defaults to packager |
+| `maintainer` | Defaults to packager |
 | `uploaders` | Defaults to packager |
 | `priority` | |
 | `multiArch` | Configure multi-arch behavior: NONE (default), SAME, FOREIGN, ALLOWED (see: https://wiki.ubuntu.com/MultiarchSpec ) |
