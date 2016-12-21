@@ -94,6 +94,14 @@ requires(String packageName, String version, int flag)
 
 For information about possible flags, see [Dependency.groovy](https://github.com/nebula-plugins/gradle-ospackage-plugin/blob/master/src/main/groovy/com/netflix/gradle/plugins/packaging/Dependency.groovy#L43).
 
+## Alternative Dependencies
+
+As of v3.6.0, alternative dependencies are supported through `or`:
+
+```
+requires(String packageName, String version, int flag).or(String packageName, String version, int flag)
+```
+
 # Other Relationships
 
 Debian packages support declaration of other relationships. The Deb task supports the following in addition to Requires:
