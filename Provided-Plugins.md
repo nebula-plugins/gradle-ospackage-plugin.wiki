@@ -123,6 +123,27 @@ A task used for templating will be created for each combination of System Packag
 a daemon called Foobar, a Rpm task, and a Deb task, there would also be a buildDebFoobarDaemon task and a buildRpmFoobarDaemon
 task.
 
+### Templates Provided
+
+This plugin provide the following templates:
+
+[initd](https://github.com/nebula-plugins/gradle-ospackage-plugin/blob/master/src/main/resources/com/netflix/gradle/plugins/daemon/initd.tpl)
+[log-run](https://github.com/nebula-plugins/gradle-ospackage-plugin/blob/master/src/main/resources/com/netflix/gradle/plugins/daemon/log-run.tpl)
+[run](https://github.com/nebula-plugins/gradle-ospackage-plugin/blob/master/src/main/resources/com/netflix/gradle/plugins/daemon/run.tpl)
+
+#### Configuring templates folder
+
+Version `5.1.0` introduces a configuration value to set the path to look for these templates. This way you can override them if necessary.
+
+    daemonsTemplates.folder = '/com/netflix/gradle/plugins/daemon/custom'
+
+    daemon {
+        daemonName = "foobar" // default = packageName
+        command = "sleep infinity" // required
+    }
+
+With this change, ospackage will look for templates in `/com/netflix/gradle/plugins/daemon/custom` wither in your classpath or local filesystem.
+
 # ospackage-application plugin
 
 Takes the output of the [Application plugin](http://www.gradle.org/docs/current/userguide/application_plugin.html) and
