@@ -1,4 +1,4 @@
-`nebula.ospackage-daemon` plugin provides opinions on how should look like scripts for starting a service. It provides those default templates `run.tpl`, `log-run.tpl`, `initd.tpl`.
+`nebula.ospackage-daemon` plugin provides opinions on how should look like scripts for starting a service. It provides those default templates `run.tpl`, `log-run.tpl`, `initd.tpl`, `postInstall.tpl`.
 
 If you want to override those templates you can specify a custom folder for templates. Using this DSL:
 
