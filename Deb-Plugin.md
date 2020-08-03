@@ -10,7 +10,7 @@ buildscript {
     }
 
     dependencies {
-        classpath 'com.netflix.nebula:gradle-ospackage-plugin:1.12.2'
+        classpath 'com.netflix.nebula:gradle-ospackage-plugin:8.4.1'
     }
 }
 
