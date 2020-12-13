@@ -40,7 +40,6 @@ be set, which are specific to DEBs. Quite of them have defaults which fall back 
 | `buildHost` | |
 | `summary` | |
 | `packageDescription` | Defaults to `project.description` |
-| `license` | |
 | `packager` | |
 | `distribution` | |
 | `vendor` | |
